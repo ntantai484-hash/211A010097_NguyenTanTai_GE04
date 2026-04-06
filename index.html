@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Khám phá các bộ phim hấp dẫn với Movie Discovery App.">
+  <title>Movie Discovery App</title>
+  
+  <!-- Google Fonts for Modern Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar / Header -->
+  <header class="navbar">
+    <div class="logo">
+      🎬 <span class="brand-name">MovieApp</span>
+    </div>
+    
+    <div class="theme-switch-wrapper">
+      <label class="theme-switch" for="checkbox">
+        <input type="checkbox" id="checkbox" />
+        <div class="slider round">
+          <span class="icon-light">☀️</span>
+          <span class="icon-dark">🌙</span>
+        </div>
+      </label>
+    </div>
+  </header>
+
+  <div class="container">
+    <!-- Sidebar for Desktop -->
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <h3>Tìm kiếm</h3>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Tên phim...">
+        </div>
+      </div>
+
+      <div class="sidebar-section">
+        <h3>Thể loại</h3>
+        <div id="genreFilters" class="genre-filters">
+          <!-- Checkbox genres will be generated here by JS -->
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <div id="noResults" class="hidden no-results">
+        <p>Không tìm thấy bộ phim nào phù hợp.</p>
+      </div>
+      <div id="movieList" class="movie-grid">
+        <!-- Movie cards will be rendered here -->
+      </div>
+    </main>
+  </div>
+
+  <!-- Modal for Movie Details -->
+  <div id="movieModal" class="modal hidden">
+    <div class="modal-content">
+      <button class="close-btn" id="closeModal">&times;</button>
+      <div id="modalBody" class="modal-body">
+        <!-- Modal content loaded via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
